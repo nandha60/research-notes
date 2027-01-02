@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Research Notes · Nandha Kumar V</title>
+    <link>https://nandha60.github.io/research-notes/</link>
+    <description>Plain-language syntheses of peer-reviewed open-access science with boundary conditions and verified DOIs.</description>
+    <item>
+      <title>Unlocking raw-corncob consolidated bioprocessing for malic acid</title>
+      <link>https://nandha60.github.io/research-notes/posts/unlocking-raw-corncob-consolidated-bioprocessing-for-mal/index.html</link>
+      <guid>https://nandha60.github.io/research-notes/posts/unlocking-raw-corncob-consolidated-bioprocessing-for-mal/index.html</guid>
+      <description>License-safe DOI comparison of raw-corncob malic acid bioprocessing (CC BY-NC-ND, link-out only) and sono-enzymatic lignin nanoparticles (CC BY).</description>
+    </item>
+    <item>
+      <title>Nanoemulsion Design: Why Oil Viscosity Beats Surfactant Guessing</title>
+      <link>https://nandha60.github.io/research-notes/posts/nanoemulsion-viscosity-vs-surfactant-2026/index.html</link>
+      <guid>https://nandha60.github.io/research-notes/posts/nanoemulsion-viscosity-vs-surfactant-2026/index.html</guid>
+      <description>Two 2026 CC BY studies link oil viscosity, accelerated thermal stress, and controlled crop bioactivity — plus the open-field limits that remain.</description>
+    </item>
+    <item>
+      <title>VeriGap v0.1.0: 1.7ms Strict-Offline Deterministic Verification for AI Agents</title>
+      <link>https://nandha60.github.io/research-notes/posts/verigap-v0-1-0-offline-deterministic-verification/index.html</link>
+      <guid>https://nandha60.github.io/research-notes/posts/verigap-v0-1-0-offline-deterministic-verification/index.html</guid>
+      <description>Teardown of VeriGap v0.1.0: 1.7ms strict-offline socket-blocked verification, 4 deterministic verifiers, SHA-256 hash-chained audit receipts, and a failure-to-eval pytest + RLVR JSONL compiler.</description>
+    </item>
+    <item>
+      <title>Optimization of a Cellulose-Degrading Fungal Consortium</title>
+      <link>https://nandha60.github.io/research-notes/posts/optimization-of-the-construction-of-a-cellulose-degradin/index.html</link>
+      <guid>https://nandha60.github.io/research-notes/posts/optimization-of-the-construction-of-a-cellulose-degradin/index.html</guid>
+      <description>Five efficient cellulose-degrading fungal strains were isolated from decaying straw and were identified as Aspergillus niger, Rhizopus…</description>
+    </item>
+  </channel>
+</rss>

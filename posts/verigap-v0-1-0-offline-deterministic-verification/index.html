@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeriGap v0.1.0: 1.7ms Strict-Offline Deterministic Verification for AI Agents · Research Notes</title>
+<meta name="description" content="Teardown of VeriGap v0.1.0: 1.7ms strict-offline socket-blocked verification, 4 deterministic verifiers, SHA-256 hash-chained audit receipts, and a failure-to-eval pytest + RLVR JSONL compiler.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VeriGap v0.1.0: 1.7ms Strict-Offline Deterministic Verification for AI Agents">
+<meta property="og:description" content="Teardown of VeriGap v0.1.0: 1.7ms strict-offline socket-blocked verification, 4 deterministic verifiers, SHA-256 hash-chained audit receipts, and a failure-to-eval pytest + RLVR JSONL compiler.">
+<meta property="og:url" content="https://nandha60.github.io/research-notes/posts/verigap-v0-1-0-offline-deterministic-verification/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VeriGap v0.1.0: 1.7ms Strict-Offline Deterministic Verification for AI Agents">
+<meta name="twitter:description" content="Teardown of VeriGap v0.1.0: 1.7ms strict-offline socket-blocked verification, 4 deterministic verifiers, SHA-256 hash-chained audit receipts, and a failure-to-eval pytest + RLVR JSONL compiler.">
+
+<link rel="canonical" href="https://nandha60.github.io/research-notes/posts/verigap-v0-1-0-offline-deterministic-verification/index.html">
+<link rel="alternate" type="application/rss+xml" title="Research Notes RSS" href="../../feed.xml">
+<link rel="stylesheet" href="../../style.css">
+</head><body>
+<header><div class="wrap">
+  <div class="brand"><a href="../../index.html" style="border:none;">← Research Notes</a> · <a href="../../assets.html" style="border:none;">Technical Kits</a> · <a href="../../work-with-me.html" style="border:none;">Work With Me</a></div>
+  <h1>VeriGap v0.1.0: 1.7ms Strict-Offline Deterministic Verification for AI Agents</h1>
+  <div class="meta">2026-W53 · Published 2027-01-01 · Open-Access Synthesis</div>
+  <div class="tags"><span class="tag">ai-systems</span><span class="tag">verification</span><span class="tag">open-source</span><span class="tag">evals</span><span class="tag">python</span></div>
+</div></header>
+<main class="wrap">
+  
+  <article><h2>Context</h2>
+<p>Most LLM guardrail pipelines still rely on a second network call to another probabilistic model to judge the first model&#x27;s output. That introduces nondeterministic failure modes, extra runtime latency, and silent external data egress. <strong>VeriGap v0.1.0</strong> (<code>https://github.com/nandha60/verigap</code>) takes the opposite architectural path: deterministic, strict-offline verification running in <strong>1.7ms</strong> with network sockets blocked at runtime.</p>
+<h2>Core Architecture (v0.1.0)</h2>
+<ul><li><strong>Strict-offline socket-blocked runtime (1.7ms):</strong> Verifications execute locally inside a socket-blocked sandbox with zero external API calls, keeping deterministic latency repeatable across CI and air-gapped environments.</li><li><strong>4 deterministic verifiers:</strong> Modular, rule-driven checks replace fuzzy judge prompts with reproducible pass/fail assertions over structured agent outputs and schema invariants.</li><li><strong>SHA-256 hash-chained audit receipt:</strong> Every verification run emits a cryptographically chained SHA-256 receipt linking prior records, creating tamper-evident audit trails suitable for compliance reviews.</li><li><strong>Failure-to-eval <code>pytest</code> + RLVR JSONL compiler:</strong> Caught failures compile directly into reproducible <code>pytest</code> regression suites and RLVR-ready JSONL records, closing the loop between production defects and post-training evals.</li></ul>
+<h2>Trade-offs &amp; Boundary Conditions</h2>
+<ul><li>Deterministic verifiers catch structural, schema, citation, and rule violations cheaply and reproducibly — they do <strong>not</strong> replace semantic judgment on open-ended creative prose.</li><li>Best deployed as a fast pre-flight gate before any slower model-based review or human audit step.</li><li>Reported <code>1.7ms</code> latency reflects local strict-offline execution of the v0.1.0 open-core suite on socket-blocked verification checks; end-to-end pipeline latency scales with custom domain rules.</li></ul>
+<h2>Open-Core &amp; Early Access</h2>
+<ul><li><strong>Open-Core (MIT / GitHub):</strong> <a href="https://github.com/nandha60/verigap" rel="noopener noreferrer">github.com/nandha60/verigap</a></li><li><strong>Pro Compliance &amp; Domain Rule Packs (FinTech / Bio-Lab / EU AI Act) — Early Access:</strong> <a href="https://github.com/nandha60/verigap/issues/new?title=Early+Access%3A+Pro+Compliance+%26+Domain+Rule+Packs" rel="noopener noreferrer">Join waitlist via GitHub Issues</a></li></ul>
+<p>--- <em>Open templates &amp; reproducible kits: <a href="https://nandha60.github.io/research-notes/assets.html?utm_source=blog&amp;utm_campaign=2026-W53" rel="noopener noreferrer">Technical Kits</a> · Capability-level R&amp;D advisory/speaking: <a href="https://nandha60.github.io/research-notes/work-with-me.html?utm_source=blog&amp;utm_campaign=2026-W53" rel="noopener noreferrer">Work With Me</a>.</em></p></article>
+</main>
+<footer><div class="wrap">Canonical archive built automatically from peer-reviewed open-access sources · Zero unpublished thesis data · <a href="../../feed.xml">RSS</a></div></footer>
+</body></html>

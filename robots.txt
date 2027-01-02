@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nandha60.github.io/research-notes/sitemap.xml
